@@ -1,0 +1,18 @@
+/* RESET (VERY IMPORTANT) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL SCREEN FIX */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* BODY STYLE */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f3f6; /* Flipkart background */
+}
